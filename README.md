@@ -42,4 +42,4 @@ Most of these repositories are private (client and commercial code). I'm happy t
 
 **Also:** MBA · Product Delivery Manager for a U.S. ERP start-up · visiting lecturer and speaker on AI in accounting, audit and cooperatives.
 
-**Contact:** [LinkedIn](https://linkedin.com/in/kpdgayao) · kpdgayao@gmail.com
+**Contact:** [LinkedIn](https://linkedin.com/in/kpdgayao) 
